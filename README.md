@@ -102,3 +102,5 @@ python3 easy/0001_two_sum.py
 | 2026-11-27 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) · [Python](medium/0054_spiral_matrix.py) | Medium |
 | 2026-11-28 | [71. Simplify Path](https://leetcode.com/problems/simplify-path/) · [Python](medium/0071_simplify_path.py) | Medium |
 | 2026-11-28 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) · [Python](medium/0150_evaluate_reverse_polish_notation.py) | Medium |
+| 2026-11-29 | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) · [Python](easy/0069_sqrt_x.py) | Easy |
+| 2026-11-29 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) · [Python](medium/0875_koko_eating_bananas.py) | Medium |
