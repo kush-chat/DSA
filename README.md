@@ -104,3 +104,5 @@ python3 easy/0001_two_sum.py
 | 2026-11-28 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) · [Python](medium/0150_evaluate_reverse_polish_notation.py) | Medium |
 | 2026-11-29 | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) · [Python](easy/0069_sqrt_x.py) | Easy |
 | 2026-11-29 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) · [Python](medium/0875_koko_eating_bananas.py) | Medium |
+| 2026-11-30 | [100. Same Tree](https://leetcode.com/problems/same-tree/) · [Python](easy/0100_same_tree.py) | Easy |
+| 2026-11-30 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) · [Python](easy/0101_symmetric_tree.py) | Easy |
