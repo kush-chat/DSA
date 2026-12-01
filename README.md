@@ -106,3 +106,5 @@ python3 easy/0001_two_sum.py
 | 2026-11-29 | [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) · [Python](medium/0875_koko_eating_bananas.py) | Medium |
 | 2026-11-30 | [100. Same Tree](https://leetcode.com/problems/same-tree/) · [Python](easy/0100_same_tree.py) | Easy |
 | 2026-11-30 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) · [Python](easy/0101_symmetric_tree.py) | Easy |
+| 2026-12-01 | [91. Decode Ways](https://leetcode.com/problems/decode-ways/) · [Python](medium/0091_decode_ways.py) | Medium |
+| 2026-12-01 | [139. Word Break](https://leetcode.com/problems/word-break/) · [Python](medium/0139_word_break.py) | Medium |
