@@ -108,3 +108,5 @@ python3 easy/0001_two_sum.py
 | 2026-11-30 | [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) · [Python](easy/0101_symmetric_tree.py) | Easy |
 | 2026-12-01 | [91. Decode Ways](https://leetcode.com/problems/decode-ways/) · [Python](medium/0091_decode_ways.py) | Medium |
 | 2026-12-01 | [139. Word Break](https://leetcode.com/problems/word-break/) · [Python](medium/0139_word_break.py) | Medium |
+| 2026-12-02 | [15. 3Sum](https://leetcode.com/problems/3sum/) · [Python](medium/0015_3sum.py) | Medium |
+| 2026-12-02 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) · [Python](medium/0167_two_sum_ii_input_array_is_sorted.py) | Medium |
