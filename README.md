@@ -110,3 +110,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-01 | [139. Word Break](https://leetcode.com/problems/word-break/) · [Python](medium/0139_word_break.py) | Medium |
 | 2026-12-02 | [15. 3Sum](https://leetcode.com/problems/3sum/) · [Python](medium/0015_3sum.py) | Medium |
 | 2026-12-02 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) · [Python](medium/0167_two_sum_ii_input_array_is_sorted.py) | Medium |
+| 2026-12-03 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) · [Python](medium/0057_insert_interval.py) | Medium |
+| 2026-12-03 | [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) · [Python](medium/0986_interval_list_intersections.py) | Medium |
