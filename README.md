@@ -112,3 +112,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-02 | [167. Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) · [Python](medium/0167_two_sum_ii_input_array_is_sorted.py) | Medium |
 | 2026-12-03 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) · [Python](medium/0057_insert_interval.py) | Medium |
 | 2026-12-03 | [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) · [Python](medium/0986_interval_list_intersections.py) | Medium |
+| 2026-12-04 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) · [Python](medium/0022_generate_parentheses.py) | Medium |
+| 2026-12-04 | [77. Combinations](https://leetcode.com/problems/combinations/) · [Python](medium/0077_combinations.py) | Medium |
