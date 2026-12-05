@@ -114,3 +114,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-03 | [986. Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) · [Python](medium/0986_interval_list_intersections.py) | Medium |
 | 2026-12-04 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) · [Python](medium/0022_generate_parentheses.py) | Medium |
 | 2026-12-04 | [77. Combinations](https://leetcode.com/problems/combinations/) · [Python](medium/0077_combinations.py) | Medium |
+| 2026-12-05 | [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) · [Python](easy/0876_middle_of_the_linked_list.py) | Easy |
+| 2026-12-05 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) · [Python](easy/0234_palindrome_linked_list.py) | Easy |
