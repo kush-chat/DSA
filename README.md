@@ -116,3 +116,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-04 | [77. Combinations](https://leetcode.com/problems/combinations/) · [Python](medium/0077_combinations.py) | Medium |
 | 2026-12-05 | [876. Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) · [Python](easy/0876_middle_of_the_linked_list.py) | Easy |
 | 2026-12-05 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) · [Python](easy/0234_palindrome_linked_list.py) | Easy |
+| 2026-12-06 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) · [Python](medium/0416_partition_equal_subset_sum.py) | Medium |
+| 2026-12-06 | [494. Target Sum](https://leetcode.com/problems/target-sum/) · [Python](medium/0494_target_sum.py) | Medium |
