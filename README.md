@@ -118,3 +118,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-05 | [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) · [Python](easy/0234_palindrome_linked_list.py) | Easy |
 | 2026-12-06 | [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) · [Python](medium/0416_partition_equal_subset_sum.py) | Medium |
 | 2026-12-06 | [494. Target Sum](https://leetcode.com/problems/target-sum/) · [Python](medium/0494_target_sum.py) | Medium |
+| 2026-12-07 | [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/) · [Python](medium/0547_number_of_provinces.py) | Medium |
+| 2026-12-07 | [1971. Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) · [Python](easy/1971_find_if_path_exists_in_graph.py) | Easy |
