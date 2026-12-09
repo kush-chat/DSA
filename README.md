@@ -122,3 +122,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-07 | [1971. Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) · [Python](easy/1971_find_if_path_exists_in_graph.py) | Easy |
 | 2026-12-08 | [973. K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) · [Python](medium/0973_k_closest_points_to_origin.py) | Medium |
 | 2026-12-08 | [1046. Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) · [Python](easy/1046_last_stone_weight.py) | Easy |
+| 2026-12-09 | [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) · [Python](medium/0424_longest_repeating_character_replacement.py) | Medium |
+| 2026-12-09 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) · [Python](medium/1004_max_consecutive_ones_iii.py) | Medium |
