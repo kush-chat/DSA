@@ -126,3 +126,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-09 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) · [Python](medium/1004_max_consecutive_ones_iii.py) | Medium |
 | 2026-12-10 | [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) · [Python](easy/0035_search_insert_position.py) | Easy |
 | 2026-12-10 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) · [Python](medium/0162_find_peak_element.py) | Medium |
+| 2026-12-11 | [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) · [Python](medium/0152_maximum_product_subarray.py) | Medium |
+| 2026-12-11 | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) · [Python](medium/0918_maximum_sum_circular_subarray.py) | Medium |
