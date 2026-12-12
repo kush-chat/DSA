@@ -128,3 +128,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-10 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) · [Python](medium/0162_find_peak_element.py) | Medium |
 | 2026-12-11 | [152. Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) · [Python](medium/0152_maximum_product_subarray.py) | Medium |
 | 2026-12-11 | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) · [Python](medium/0918_maximum_sum_circular_subarray.py) | Medium |
+| 2026-12-12 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) · [Python](medium/0402_remove_k_digits.py) | Medium |
+| 2026-12-12 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) · [Python](medium/0735_asteroid_collision.py) | Medium |
