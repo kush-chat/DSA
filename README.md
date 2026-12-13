@@ -130,3 +130,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-11 | [918. Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) · [Python](medium/0918_maximum_sum_circular_subarray.py) | Medium |
 | 2026-12-12 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) · [Python](medium/0402_remove_k_digits.py) | Medium |
 | 2026-12-12 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) · [Python](medium/0735_asteroid_collision.py) | Medium |
+| 2026-12-13 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) · [Python](easy/0094_binary_tree_inorder_traversal.py) | Easy |
+| 2026-12-13 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) · [Python](easy/0144_binary_tree_preorder_traversal.py) | Easy |
