@@ -132,3 +132,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-12 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) · [Python](medium/0735_asteroid_collision.py) | Medium |
 | 2026-12-13 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) · [Python](easy/0094_binary_tree_inorder_traversal.py) | Easy |
 | 2026-12-13 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) · [Python](easy/0144_binary_tree_preorder_traversal.py) | Easy |
+| 2026-12-14 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) · [Python](easy/0724_find_pivot_index.py) | Easy |
+| 2026-12-14 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) · [Python](medium/0525_contiguous_array.py) | Medium |
