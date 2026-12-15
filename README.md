@@ -134,3 +134,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-13 | [144. Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) · [Python](easy/0144_binary_tree_preorder_traversal.py) | Easy |
 | 2026-12-14 | [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) · [Python](easy/0724_find_pivot_index.py) | Easy |
 | 2026-12-14 | [525. Contiguous Array](https://leetcode.com/problems/contiguous-array/) · [Python](medium/0525_contiguous_array.py) | Medium |
+| 2026-12-15 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) · [Python](easy/0026_remove_duplicates_from_sorted_array.py) | Easy |
+| 2026-12-15 | [80. Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) · [Python](medium/0080_remove_duplicates_from_sorted_array_ii.py) | Medium |
