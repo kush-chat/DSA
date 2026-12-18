@@ -140,3 +140,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-16 | [931. Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/) · [Python](medium/0931_minimum_falling_path_sum.py) | Medium |
 | 2026-12-17 | [28. Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) · [Python](easy/0028_find_the_index_of_the_first_occurrence_in_a_string.py) | Easy |
 | 2026-12-17 | [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) · [Python](easy/0459_repeated_substring_pattern.py) | Easy |
+| 2026-12-18 | [134. Gas Station](https://leetcode.com/problems/gas-station/) · [Python](medium/0134_gas_station.py) | Medium |
+| 2026-12-18 | [135. Candy](https://leetcode.com/problems/candy/) · [Python](hard/0135_candy.py) | Hard |
