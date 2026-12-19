@@ -142,3 +142,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-17 | [459. Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) · [Python](easy/0459_repeated_substring_pattern.py) | Easy |
 | 2026-12-18 | [134. Gas Station](https://leetcode.com/problems/gas-station/) · [Python](medium/0134_gas_station.py) | Medium |
 | 2026-12-18 | [135. Candy](https://leetcode.com/problems/candy/) · [Python](hard/0135_candy.py) | Hard |
+| 2026-12-19 | [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) · [Python](medium/0073_set_matrix_zeroes.py) | Medium |
+| 2026-12-19 | [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) · [Python](medium/0240_search_a_2d_matrix_ii.py) | Medium |
