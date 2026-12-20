@@ -144,3 +144,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-18 | [135. Candy](https://leetcode.com/problems/candy/) · [Python](hard/0135_candy.py) | Hard |
 | 2026-12-19 | [73. Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) · [Python](medium/0073_set_matrix_zeroes.py) | Medium |
 | 2026-12-19 | [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) · [Python](medium/0240_search_a_2d_matrix_ii.py) | Medium |
+| 2026-12-20 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) · [Python](easy/0088_merge_sorted_array.py) | Easy |
+| 2026-12-20 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) · [Python](easy/0977_squares_of_a_sorted_array.py) | Easy |
