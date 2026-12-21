@@ -146,3 +146,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-19 | [240. Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) · [Python](medium/0240_search_a_2d_matrix_ii.py) | Medium |
 | 2026-12-20 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) · [Python](easy/0088_merge_sorted_array.py) | Easy |
 | 2026-12-20 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) · [Python](easy/0977_squares_of_a_sorted_array.py) | Easy |
+| 2026-12-21 | [72. Edit Distance](https://leetcode.com/problems/edit-distance/) · [Python](medium/0072_edit_distance.py) | Medium |
+| 2026-12-21 | [583. Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/) · [Python](medium/0583_delete_operation_for_two_strings.py) | Medium |
