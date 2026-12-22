@@ -148,3 +148,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-20 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) · [Python](easy/0977_squares_of_a_sorted_array.py) | Easy |
 | 2026-12-21 | [72. Edit Distance](https://leetcode.com/problems/edit-distance/) · [Python](medium/0072_edit_distance.py) | Medium |
 | 2026-12-21 | [583. Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/) · [Python](medium/0583_delete_operation_for_two_strings.py) | Medium |
+| 2026-12-22 | [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) · [Python](medium/0621_task_scheduler.py) | Medium |
+| 2026-12-22 | [1094. Car Pooling](https://leetcode.com/problems/car-pooling/) · [Python](medium/1094_car_pooling.py) | Medium |
