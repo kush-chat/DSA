@@ -150,3 +150,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-21 | [583. Delete Operation for Two Strings](https://leetcode.com/problems/delete-operation-for-two-strings/) · [Python](medium/0583_delete_operation_for_two_strings.py) | Medium |
 | 2026-12-22 | [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/) · [Python](medium/0621_task_scheduler.py) | Medium |
 | 2026-12-22 | [1094. Car Pooling](https://leetcode.com/problems/car-pooling/) · [Python](medium/1094_car_pooling.py) | Medium |
+| 2026-12-23 | [695. Max Area of Island](https://leetcode.com/problems/max-area-of-island/) · [Python](medium/0695_max_area_of_island.py) | Medium |
+| 2026-12-23 | [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/) · [Python](easy/0463_island_perimeter.py) | Easy |
