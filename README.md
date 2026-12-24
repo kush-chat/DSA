@@ -152,3 +152,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-22 | [1094. Car Pooling](https://leetcode.com/problems/car-pooling/) · [Python](medium/1094_car_pooling.py) | Medium |
 | 2026-12-23 | [695. Max Area of Island](https://leetcode.com/problems/max-area-of-island/) · [Python](medium/0695_max_area_of_island.py) | Medium |
 | 2026-12-23 | [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/) · [Python](easy/0463_island_perimeter.py) | Easy |
+| 2026-12-24 | [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · [Python](hard/0041_first_missing_positive.py) | Hard |
+| 2026-12-24 | [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) · [Python](medium/0442_find_all_duplicates_in_an_array.py) | Medium |
