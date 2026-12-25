@@ -154,3 +154,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-23 | [463. Island Perimeter](https://leetcode.com/problems/island-perimeter/) · [Python](easy/0463_island_perimeter.py) | Easy |
 | 2026-12-24 | [41. First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · [Python](hard/0041_first_missing_positive.py) | Hard |
 | 2026-12-24 | [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) · [Python](medium/0442_find_all_duplicates_in_an_array.py) | Medium |
+| 2026-12-25 | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) · [Python](medium/0098_validate_binary_search_tree.py) | Medium |
+| 2026-12-25 | [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [Python](medium/0230_kth_smallest_element_in_a_bst.py) | Medium |
