@@ -156,3 +156,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-24 | [442. Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) · [Python](medium/0442_find_all_duplicates_in_an_array.py) | Medium |
 | 2026-12-25 | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) · [Python](medium/0098_validate_binary_search_tree.py) | Medium |
 | 2026-12-25 | [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [Python](medium/0230_kth_smallest_element_in_a_bst.py) | Medium |
+| 2026-12-26 | [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) · [Python](easy/0083_remove_duplicates_from_sorted_list.py) | Easy |
+| 2026-12-26 | [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) · [Python](easy/0203_remove_linked_list_elements.py) | Easy |
