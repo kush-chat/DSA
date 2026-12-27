@@ -158,3 +158,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-25 | [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · [Python](medium/0230_kth_smallest_element_in_a_bst.py) | Medium |
 | 2026-12-26 | [83. Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) · [Python](easy/0083_remove_duplicates_from_sorted_list.py) | Easy |
 | 2026-12-26 | [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) · [Python](easy/0203_remove_linked_list_elements.py) | Easy |
+| 2026-12-27 | [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) · [Python](easy/0219_contains_duplicate_ii.py) | Easy |
+| 2026-12-27 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) · [Python](easy/0485_max_consecutive_ones.py) | Easy |
