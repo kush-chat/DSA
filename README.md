@@ -160,3 +160,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-26 | [203. Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) · [Python](easy/0203_remove_linked_list_elements.py) | Easy |
 | 2026-12-27 | [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) · [Python](easy/0219_contains_duplicate_ii.py) | Easy |
 | 2026-12-27 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) · [Python](easy/0485_max_consecutive_ones.py) | Easy |
+| 2026-12-28 | [785. Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) · [Python](medium/0785_is_graph_bipartite.py) | Medium |
+| 2026-12-28 | [797. All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) · [Python](medium/0797_all_paths_from_source_to_target.py) | Medium |
