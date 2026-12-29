@@ -162,3 +162,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-27 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) · [Python](easy/0485_max_consecutive_ones.py) | Easy |
 | 2026-12-28 | [785. Is Graph Bipartite?](https://leetcode.com/problems/is-graph-bipartite/) · [Python](medium/0785_is_graph_bipartite.py) | Medium |
 | 2026-12-28 | [797. All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) · [Python](medium/0797_all_paths_from_source_to_target.py) | Medium |
+| 2026-12-29 | [763. Partition Labels](https://leetcode.com/problems/partition-labels/) · [Python](medium/0763_partition_labels.py) | Medium |
+| 2026-12-29 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) · [Python](medium/0921_minimum_add_to_make_parentheses_valid.py) | Medium |
