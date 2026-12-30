@@ -164,3 +164,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-28 | [797. All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) · [Python](medium/0797_all_paths_from_source_to_target.py) | Medium |
 | 2026-12-29 | [763. Partition Labels](https://leetcode.com/problems/partition-labels/) · [Python](medium/0763_partition_labels.py) | Medium |
 | 2026-12-29 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) · [Python](medium/0921_minimum_add_to_make_parentheses_valid.py) | Medium |
+| 2026-12-30 | [740. Delete and Earn](https://leetcode.com/problems/delete-and-earn/) · [Python](medium/0740_delete_and_earn.py) | Medium |
+| 2026-12-30 | [983. Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) · [Python](medium/0983_minimum_cost_for_tickets.py) | Medium |
