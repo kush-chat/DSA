@@ -166,3 +166,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-29 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) · [Python](medium/0921_minimum_add_to_make_parentheses_valid.py) | Medium |
 | 2026-12-30 | [740. Delete and Earn](https://leetcode.com/problems/delete-and-earn/) · [Python](medium/0740_delete_and_earn.py) | Medium |
 | 2026-12-30 | [983. Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) · [Python](medium/0983_minimum_cost_for_tickets.py) | Medium |
+| 2026-12-31 | [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) · [Python](medium/0451_sort_characters_by_frequency.py) | Medium |
+| 2026-12-31 | [692. Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) · [Python](medium/0692_top_k_frequent_words.py) | Medium |
