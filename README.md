@@ -168,3 +168,5 @@ python3 easy/0001_two_sum.py
 | 2026-12-30 | [983. Minimum Cost For Tickets](https://leetcode.com/problems/minimum-cost-for-tickets/) · [Python](medium/0983_minimum_cost_for_tickets.py) | Medium |
 | 2026-12-31 | [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) · [Python](medium/0451_sort_characters_by_frequency.py) | Medium |
 | 2026-12-31 | [692. Top K Frequent Words](https://leetcode.com/problems/top-k-frequent-words/) · [Python](medium/0692_top_k_frequent_words.py) | Medium |
+| 2027-01-01 | [1011. Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) · [Python](medium/1011_capacity_to_ship_packages_within_d_days.py) | Medium |
+| 2027-01-01 | [1283. Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) · [Python](medium/1283_find_the_smallest_divisor_given_a_threshold.py) | Medium |
